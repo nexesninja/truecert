@@ -139,7 +139,14 @@ button:disabled { opacity: 0.6; cursor: default; }
 .note { color: var(--slate); font-size: 0.85rem; }
 .note p { margin: 0 0 0.5rem; }
 .note ul { margin: 0.5rem 0; padding-left: 1.2rem; }
-.org-logo { display: block; width: 56px; height: 56px; object-fit: contain; margin-bottom: 0.75rem; }
+.org-logo {
+  display: block;
+  height: 52px;
+  width: auto;
+  max-width: 100%;
+  margin-bottom: 0.9rem;
+  mix-blend-mode: multiply; /* the PNG has a white background; this lets the green tint show through it */
+}
 
 .record { margin: 1rem 0 0; }
 .record div { display: flex; gap: 1rem; padding: 0.4rem 0; border-top: 1px solid var(--rule); }
